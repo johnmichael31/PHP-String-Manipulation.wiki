@@ -1,8 +1,8 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Here's the <strong>expanded version</strong> of your PHP string functions, including explanations, examples, and expected outputs! 🚀</p>
+<!--StartFragment--><html><head></head><body>
 <hr>
-<h1><strong>PHP String Manipulation (Extended)</strong></h1>
+<h1><strong>PHP String Manipulation</strong></h1>
 <p>PHP provides various functions to <strong>work with strings efficiently</strong>. Let's go through each function with detailed explanations, examples, and outputs.</p>
 <hr>
 <h3><strong>1. <code inline="">strlen($string)</code> - Get String Length</strong></h3>
@@ -235,8 +235,6 @@ str_replace() | Replace text | str_replace("World", "PHP", "Hello World") | "Hel
 str_repeat() | Repeat string | str_repeat("Hi ", 3) | "Hi Hi Hi "
 
 
-<hr>
-<p>😂 That was a <strong>lot</strong> of string functions! Hope this satisfies your <strong>PHP hunger</strong>!<br>
-Let me know if you need <strong>more examples</strong> or explanations. 🚀</p></body></html><!--EndFragment-->
+</body></html><!--EndFragment-->
 </body>
 </html>
